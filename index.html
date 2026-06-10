@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment-8 by Bishal</title>
+</head>
+<body>
+    <h1><center>JavaScript Assignment-8 by Bishal</center></h1>
+
+
+    <script>
+       
+// Question 1: Array
+
+
+console.log(" Question 1: Array ");
+
+const fruits = ["Apple", "Banana", "Mango"];
+
+console.log("Original Array:", fruits);
+
+
+fruits.push("Orange");
+console.log("After Push:", fruits);
+
+
+fruits.pop();
+console.log("After Pop:", fruits);
+
+
+
+// Question 2: Array Methods
+
+
+console.log("\n Question 2: Array Methods ");
+
+const numbers = [10, 20, 30, 40, 50];
+
+
+const doubledNumbers = numbers.map(num => num * 2);
+
+console.log("Original Numbers:", numbers);
+console.log("After map() * 2:", doubledNumbers);
+
+
+const filteredNumbers = numbers.filter(num => num > 25);
+
+console.log("Numbers Greater Than 25:", filteredNumbers);
+
+
+
+// Question 3: Object
+
+
+console.log("\n Question 3: Object ");
+
+const student = {
+    name: "Rahim",
+    age: 22
+};
+
+
+const keys = Object.keys(student);
+
+console.log("Object Keys:", keys);
+
+
+console.log("Has age property?", student.hasOwnProperty("age"));
+
+
+
+// Question 4: Spread Operator
+
+
+console.log("\n Question 4: Spread Operator ");
+
+const arr1 = [1, 2, 3];
+const arr2 = [4, 5, 6];
+
+// Merge arrays
+const mergedArray = [...arr1, ...arr2];
+
+console.log("Merged Array:", mergedArray);
+
+
+
+// Question 5: Rest Parameter
+
+
+console.log("\n Question 5: Rest Parameter ");
+
+function sum(...numbers) {
+    return numbers.reduce((total, num) => total + num, 0);
+}
+
+console.log("Sum:", sum(10, 20, 30));
+
+
+
+// Question 6: Hoisting
+
+
+console.log("\n Question 6: Hoisting ");
+
+console.log(a); 
+var a = 10;
+
+/*
+Output:
+undefined
+
+Explanation:
+Variable declarations with 'var' are hoisted,
+but the value assignment is not.
+JavaScript interprets it like:
+
+var a;
+console.log(a);
+a = 10;
+*/
+    </script>
+</body>
+</html>
